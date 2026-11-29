@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "owningTool": "tool-a",
+  "candidateScopes": ["pr-readiness-check", "ci-triage"],
+  "window": { "start": "2026-11-01", "end": "2026-11-28" },
+  "recurringCost": { "value": 12.5, "unit": "USD", "per": "month", "basis": "measured" },
+  "overlap": {
+    "documented": true,
+    "overlappingTool": "tool-b",
+    "sourceRef": "toolkit-registry-entry-7",
+    "confirmedReplacementScopes": ["pr-readiness-check"]
+  },
+  "usage": { "observed": 9, "unit": "invocations", "basis": "measured", "cohort": { "present": 9, "total": 10 } },
+  "entries": [
+    { "id": "E1", "scope": "pr-readiness-check", "observedAt": "2026-11-03" },
+    { "id": "E2", "scope": "ci-triage", "observedAt": "2026-11-05" },
+    { "id": "E3", "scope": "pr-readiness-check", "observedAt": "2026-11-09" },
+    { "id": "E4", "scope": "ci-triage", "observedAt": "2026-11-14" },
+    { "id": "E5", "scope": "pr-readiness-check", "observedAt": "2026-11-20" },
+    { "id": "E6", "scope": "ci-triage", "observedAt": "2026-11-26" }
+  ]
+}

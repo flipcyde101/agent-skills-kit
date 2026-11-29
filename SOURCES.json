@@ -1,0 +1,245 @@
+[
+  {
+    "skill": "verify-pr-readiness",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "review-pr-change",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "screen-upstream-issue",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "summarize-maintainer-feedback",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "resolve-pr-conflict",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "scope-mutation-run",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "resume-agent-task",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "check-an-agent-action",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "verify-an-ai-answer",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "measure-tool-roi",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "prepare-portfolio-proof",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "review-eval-case",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "classify-ci-failure",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "prepare-lab-test",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "design-regression-controls",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "check-dependency-lane",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "review-browser-evidence",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "validate-windows-release",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "close-task-storage",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "rehearse-workflow-recovery",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "verify-skill-portability",
+    "source": "local dev-toolkit-skills-20",
+    "branch": "work/factory-readiness-roi-20261128",
+    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+  },
+  {
+    "skill": "google-flow-launch-demos",
+    "source": "factory follow-through pilot (staged, unversioned)",
+    "sha256": "7649f309fcd3478f0378739be6c695f3df9525a65130a8778ff002739b137be5"
+  },
+  {
+    "skill": "windows-storage-triage",
+    "source": "installed skill copy",
+    "sha256": "d4a400bd75db8b1d2d3998d00fb21399ddf87ff6526fc15d65df44e636aea7ed"
+  },
+  {
+    "skill": "write-a-testable-brief",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "choose-the-smallest-tool",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "trim-context-with-proof",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "compare-options-fairly",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "design-a-cheap-trial",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "check-a-number",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "capture-decisions-from-notes",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "write-a-useful-status-update",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "resolve-conflicting-instructions",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "edit-without-changing-meaning",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "test-instructions-as-a-new-user",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "audit-a-template",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "share-a-safe-example",
+    "source": "factory follow-through pilot (staged, unversioned)",
+    "sha256": "7b32a78bc2df19a3a0e2ec04e61ac748a1220e89a1ec919fbafc5b6568741c5e"
+  },
+  {
+    "skill": "plan-an-undo",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "prepare-a-delivery",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "build-a-personal-runbook",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "turn-repeat-work-into-a-tool",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  },
+  {
+    "skill": "write-a-good-help-request",
+    "source": "local dev-toolkit-expansion-60",
+    "branch": "work/factory-followthrough-expansion-20261128",
+    "commit": "fbefbaf517efe6a6a67399f46838c9529ba9216f"
+  }
+]

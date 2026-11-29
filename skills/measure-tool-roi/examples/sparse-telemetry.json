@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "owningTool": "tool-a",
+  "candidateScopes": ["pr-readiness-check"],
+  "window": { "start": "2026-11-20", "end": "2026-11-28" },
+  "recurringCost": { "value": null, "unit": "USD", "per": "month", "basis": "estimated" },
+  "overlap": {
+    "documented": true,
+    "overlappingTool": "tool-b",
+    "sourceRef": "toolkit-registry-entry-7",
+    "confirmedReplacementScopes": ["pr-readiness-check"]
+  },
+  "usage": { "observed": 2, "unit": "invocations", "basis": "measured", "cohort": { "present": 3, "total": 10 } },
+  "entries": [
+    { "id": "E1", "scope": "pr-readiness-check", "observedAt": "2026-11-21" },
+    { "id": "E2", "scope": "pr-readiness-check", "observedAt": "2026-11-25" }
+  ],
+  "evidenceGaps": ["usage logs missing for seven of ten jobs"]
+}

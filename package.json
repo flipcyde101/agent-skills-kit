@@ -1,0 +1,19 @@
+{
+  "name": "agent-skills-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Forty-one portable agent skills (SKILL.md) for Codex, Claude Code and other agents: PR readiness, CI triage, eval review, safe examples, decisions and status updates.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agent-skills-kit": "./bin/agent-skills-kit.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('nothing to build')\"",
+    "test": "node --test test/*.test.mjs \"skills/**/*.test.mjs\"",
+    "list": "node bin/agent-skills-kit.mjs --list"
+  }
+}
