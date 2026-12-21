@@ -38,8 +38,8 @@
   {
     "skill": "resume-agent-task",
     "source": "local dev-toolkit-skills-20",
-    "branch": "work/factory-readiness-roi-20261128",
-    "commit": "43861a2eced25a21c20f57ae4dac7b2419ef0306"
+    "branch": "work/resume-toolkit-20261220",
+    "commit": "bbc83d8c3de7e41d8d92fedc560cbc81df9ffa1d"
   },
   {
     "skill": "check-an-agent-action",
